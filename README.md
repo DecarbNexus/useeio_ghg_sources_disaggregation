@@ -151,6 +151,19 @@ Everything else (model year, FlowSA version, file paths) is derived automaticall
 
 ---
 
+## Changelog
+
+**v1.1.1** — Data correction (SEF v1.3.0 and v1.4.0)
+- Fixed swapped `Activity Type` and `IPCC Category Code` for CH4 from natural gas stationary combustion (EPA GHGI Table 3-8) in `activity_categorization.csv`:
+  - `EPA_GHGI_T_3_8.natural_gas_nonmanufacturing` → *Natural Gas Combustion for Non-Manufacturing Purposes*, `1A4a;1A4c` (was mislabeled *…for Manufacturing Purposes*, `1A2`)
+  - `EPA_GHGI_T_3_8.ng_manufacturing` → *Natural Gas Combustion for Manufacturing Purposes*, `1A2` (was mislabeled *…for Non-Manufacturing Purposes*)
+- Emission values are unchanged; only classification metadata changed. Because `GHG Source ID` hashes the classification columns, the affected IDs changed (e.g. `d70eeadc` → `40a9b5a7` for non-manufacturing CH4).
+- Fixed `--sef-version` CLI override crashing with `UnboundLocalError`.
+
+**v1.1** — SEF v1.4.0 (2023) support, commodity form, pipeline refactor, updated visualization.
+
+---
+
 ## Limitations & planned development
 
 **Known limitations:**
@@ -173,6 +186,8 @@ Feedback welcome — open a thread in [Discussions](https://github.com/DecarbNex
 | Wrong Python version (3.12+) | Install Python 3.11 from https://www.python.org/downloads/ |
 | Network/timeout errors | Re-run; FlowSA downloads ~500 MB from AWS on first run |
 | Cached data mismatch | Clear FlowByActivity cache and re-run |
+| `FlowSA Version Mismatch` when running v1.4.0 | v1.4.0 requires FlowSA 2.1.0 (v1.3.0 uses 2.0.3); use a separate venv per SEF version |
+| `UnicodeEncodeError: 'charmap' codec` when redirecting output to a file | Set `PYTHONIOENCODING=utf-8` before running |
 
 ---
 

@@ -92,8 +92,8 @@ EPA_GHGI_T_3_68,Transmission and Storage,Energy,Table 3-68: N2O Emissions from N
 EPA_GHGI_T_3_8.coal_manufacturing,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Coal Combustion for Manufacturing Purposes,1A2
 EPA_GHGI_T_3_8.electric_power,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Electric Power Generation,Stationary Combustion,Electric Power Generation,1A1a
 EPA_GHGI_T_3_8.fuel_oil,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Fuel Oil Combustion,1A4
-EPA_GHGI_T_3_8.natural_gas_nonmanufacturing,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Natural Gas Combustion for Manufacturing Purposes,1A2
-EPA_GHGI_T_3_8.ng_manufacturing,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Natural Gas Combustion for Non-Manufacturing Purposes,1A2
+EPA_GHGI_T_3_8.natural_gas_nonmanufacturing,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Natural Gas Combustion for Non-Manufacturing Purposes,1A4a;1A4c
+EPA_GHGI_T_3_8.ng_manufacturing,,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Natural Gas Combustion for Manufacturing Purposes,1A2
 EPA_GHGI_T_3_8.residential,Fuel Oil Residential,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Residential,1A4b
 EPA_GHGI_T_3_8.residential,Natural Gas Residential,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Residential,1A4b
 EPA_GHGI_T_3_8.residential,Wood Residential,Energy,Table 3-8:  CH4 Emissions from Stationary Combustion (MMT CO2 Eq.),Fuel Combustion,Stationary Combustion,Residential,1A4b

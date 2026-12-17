@@ -1068,7 +1068,6 @@ To switch models/years, edit MODELNAME in config.py
     
     # Load and show current config
     try:
-        import config
         print(f"\nCurrent configuration:")
         print(f"   Model: {config.MODELNAME}")
         print(f"   Year: {config.MODEL_YEAR}")
